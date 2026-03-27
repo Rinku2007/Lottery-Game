@@ -1,0 +1,13 @@
+.Ticket{
+    border: 1px solid white;
+    border-radius: 15px;
+    height: 5rem;
+    width: 11rem;
+    display: flex;
+    flex-direction: column;
+    background-color: aqua;
+}
+
+.Ticket p{
+    margin: 0;
+}

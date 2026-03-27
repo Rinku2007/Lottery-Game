@@ -1,0 +1,9 @@
+
+.span{
+  display: flex;
+  flex-direction: row;
+  gap: 10px; /* spacing between spans */
+}.TicketNum{
+    font-size: 2rem;
+}
+
